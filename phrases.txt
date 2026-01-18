@@ -1,0 +1,16 @@
+Greetings from Earth, we come in peace.+00007
+We request a cultural exchange program.-01054
+Our planet orbits a yellow star.+31052
+The stars align above the dark skies.+00013
+Initiate contact immediately with our leader.-00026
+Transport beam initiated. Prepare to receive.+00001
+the universal translator is active and functioning.+00025
+Send assistance immediately, our systems are down. -00003
+We will establish a peaceful alliance.+00010
+Await further instructions before proceeding.+00005
+We come in peace. +32768
+Our systems are failing.-32767
+The aliens are approaching fast.+32767
+This is a secure communication.	-32768
+Message received. Await response.+65536
+EOF
